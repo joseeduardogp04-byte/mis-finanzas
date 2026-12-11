@@ -1,0 +1,24 @@
+{
+  "id": "./",
+  "name": "Mis finanzas",
+  "short_name": "Mis finanzas",
+  "description": "Tus tarjetas, pagos por quincena, préstamos, ingresos y gastos.",
+  "lang": "es-MX",
+  "dir": "ltr",
+  "start_url": "./#inicio",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#fbfbf2",
+  "theme_color": "#bfe3ee",
+  "categories": ["finance", "productivity"],
+  "icons": [
+    { "src": "icons/icon-192.png", "sizes": "192x192", "type": "image/png", "purpose": "any" },
+    { "src": "icons/icon-512.png", "sizes": "512x512", "type": "image/png", "purpose": "any" },
+    { "src": "icons/maskable-512.png", "sizes": "512x512", "type": "image/png", "purpose": "maskable" }
+  ],
+  "shortcuts": [
+    { "name": "Pagos por quincena", "short_name": "Pagos", "url": "./#pagos", "icons": [{ "src": "icons/icon-192.png", "sizes": "192x192", "type": "image/png" }] },
+    { "name": "Tarjetas", "short_name": "Tarjetas", "url": "./#tarjetas", "icons": [{ "src": "icons/icon-192.png", "sizes": "192x192", "type": "image/png" }] },
+    { "name": "Movimientos", "short_name": "Movimientos", "url": "./#movimientos", "icons": [{ "src": "icons/icon-192.png", "sizes": "192x192", "type": "image/png" }] }
+  ]
+}
